@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مكتبة نبراس التربية المتكاملة</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+        }
+        .main-content {
+            display: none;
+        }
+        .main-content.active {
+            display: block;
+        }
+        .nav-button {
+            transition: all 0.3s ease;
+        }
+        .nav-button.active {
+            background-color: #2563eb; /* bg-blue-600 */
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        .content-card {
+            background-color: white;
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            border-right: 4px solid #3b82f6; /* border-blue-500 */
+        }
+        .diagram {
+            display: grid;
+            grid-template-columns: 1fr auto 1fr;
+            align-items: center;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+        .diagram-item {
+            padding: 1rem;
+            border-radius: 0.5rem;
+            text-align: center;
+        }
+        .diagram-positive {
+            background-color: #dcfce7; /* bg-green-100 */
+            border: 1px solid #4ade80; /* border-green-400 */
+            color: #166534; /* text-green-800 */
+        }
+        .diagram-negative {
+            background-color: #fee2e2; /* bg-red-100 */
+            border: 1px solid #f87171; /* border-red-400 */
+            color: #991b1b; /* text-red-800 */
+        }
+        .diagram-arrow {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <div class="container mx-auto p-4 max-w-5xl">
+        <!-- Header -->
+        <header class="text-center my-6 md:my-10">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-blue-600">مكتبة نبراس التربية</h1>
+            <p class="text-slate-500 mt-2 text-lg">دليلك العملي المتكامل لتنشئة الأبناء في ضوء القرآن والسنة</p>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-7 gap-2 md:gap-3 mb-8 text-sm md:text-base">
+            <button data-target="foundations" class="nav-button active bg-white p-2 md:p-3 rounded-lg shadow-sm font-semibold">الأسس الخمسة</button>
+            <button data-target="age_0_2" class="nav-button bg-white p-2 md:p-3 rounded-lg shadow-sm font-semibold">من الولادة - سنتين</button>
+            <button data-target="age_3_6" class="nav-button bg-white p-2 md:p-3 rounded-lg shadow-sm font-semibold">3 - 6 سنوات</button>
+            <button data-target="age_7_10" class="nav-button bg-white p-2 md:p-3 rounded-lg shadow-sm font-semibold">7 - 10 سنوات</button>
+            <button data-target="age_11_plus" class="nav-button bg-white p-2 md:p-3 rounded-lg shadow-sm font-semibold">11+ سنة</button>
+            <button data-target="digital_age" class="nav-button bg-white p-2 md:p-3 rounded-lg shadow-sm font-semibold">العصر الرقمي</button>
+            <button data-target="home" class="nav-button bg-white p-2 md:p-3 rounded-lg shadow-sm font-semibold">الخارطة</button>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main>
+            <!-- Home/Map Page -->
+            <div id="home" class="main-content">
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+                    <h2 class="text-3xl font-bold text-slate-700 mb-4">خارطة طريق التربية</h2>
+                    <p class="mb-6 text-slate-500">اختر مرحلة عمرية من الأعلى لتبدأ رحلتك التربوية.</p>
+                    <img src="https://placehold.co/600x300/e0f2fe/0ea5e9?text=Nibras+Map" alt="خارطة توضيحية للمراحل التربوية" class="rounded-md mx-auto">
+                </div>
+            </div>
+
+            <!-- Foundations Page -->
+            <div id="foundations" class="main-content active">
+                <!-- Content for Foundations... -->
+                <h2 class="text-3xl font-bold text-center mb-6 text-slate-700">الأسس الخمسة للتربية النبوية</h2>
+                <div class="content-card">
+                    <h3 class="text-xl font-bold mb-2">1. التربية بالقدوة: المنهج الصامت</h3>
+                    <p>الطفل مرآة لوالديه. الدرس الأبلغ في الصدق ليس محاضرة عنه، بل أن يرى الطفل والديه صادقين. إصلاح الأبناء يبدأ بإصلاح النفس. <br><b>الدليل:</b> <span class="font-semibold text-green-700">"لَّقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ"</span> (الأحزاب: 21).</p>
+                </div>
+                <div class="content-card">
+                    <h3 class="text-xl font-bold mb-2">2. التربية بالرحمة والحب: مفتاح القلوب</h3>
+                    <p>البيئة التي تخلو من الرحمة وتعتمد على القسوة، تولد شخصية مهزوزة. الحب لا يقتصر على الحاجات المادية، بل يتعداه للتقبيل والاحتضان والكلمة الطيبة.<br><b>الدليل:</b> قول النبي ﷺ: <span class="font-semibold text-green-700">"مَنْ لا يَرْحَمْ لا يُرْحَمْ"</span> (رواه البخاري ومسلم).</p>
+                </div>
+                <div class="content-card">
+                    <h3 class="text-xl font-bold mb-2">3. التربية بالحوار والإقناع: بناء العقول</h3>
+                    <p>المنهج الإسلامي لا يربي أتباعاً مقلدين، بل يبني عقولاً واعية. الحوار الهادف يبني جسوراً من الثقة، ويجعل الوالدين الملجأ الأول لأبنائهم.<br><b>المثال النبوي:</b> حواره مع الشاب الذي استأذن في الزنا، حيث أقنعه بالعقل والعاطفة.</p>
+                </div>
+                <div class="content-card">
+                    <h3 class="text-xl font-bold mb-2">4. التربية بالعبادة: الغذاء الروحي</h3>
+                    <p>الهدف المحوري للتربية هو تنشئة إنسان عابد لله. اصطحاب الطفل للمسجد وإشراكه في الأجواء الإيمانية يغرس حب العبادة في قلبه بشكل أعمق من أي أمر مجرد.<br><b>الغاية:</b> <span class="font-semibold text-green-700">"وَمَا خَلَقْتُ الْجِنَّ وَالْإِنسَ إِلَّا لِيَعْبُدُونِ"</span> (الذاريات: 56).</p>
+                </div>
+                <div class="content-card">
+                    <h3 class="text-xl font-bold mb-2">5. التربية بالدعاء: سلاح المربي</h3>
+                    <p>الدعاء اعتراف من المربي بأن الهداية بيد الله وحده، وأن دوره يقتصر على بذل الأسباب. هذا الفهم يقي المربي من الغرور واليأس.<br><b>الدليل:</b> دعاء الأنبياء والصالحين كما في قوله تعالى: <span class="font-semibold text-green-700">"رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ"</span> (الفرقان: 74).</p>
+                </div>
+                 <!-- Diagram Section -->
+                <div class="mt-8">
+                    <h3 class="text-2xl font-bold text-center mb-4 text-slate-700">ميزان التربية: الأثر والمستقبل</h3>
+                     <div class="diagram">
+                        <div class="diagram-item diagram-positive">
+                            <p class="font-bold">القدوة الحسنة</p>
+                            <p class="text-sm">سلوك إيجابي يقتدي به الطفل</p>
+                        </div>
+                        <div class="diagram-arrow text-green-500">➔</div>
+                        <div class="diagram-item diagram-positive">
+                            <p class="font-bold">شخصية متزنة</p>
+                            <p class="text-sm">تتطابق أقوالها مع أفعالها</p>
+                        </div>
+                    </div>
+                    <div class="diagram">
+                        <div class="diagram-item diagram-negative">
+                            <p class="font-bold">الأمر بلا تطبيق</p>
+                            <p class="text-sm">تناقض بين القول والفعل</p>
+                        </div>
+                        <div class="diagram-arrow text-red-500">➔</div>
+                        <div class="diagram-item diagram-negative">
+                            <p class="font-bold">شخصية مزدوجة</p>
+                            <p class="text-sm">تفقد الثقة في القيم</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Age 0-2 Page -->
+            <div id="age_0_2" class="main-content">
+                <!-- Content for Age 0-2... -->
+                <h2 class="text-3xl font-bold text-center mb-6 text-slate-700">مرحلة التأسيس: من الولادة إلى سنتين</h2>
+                 <div class="content-card">
+                    <h3 class="text-xl font-bold mb-2">1. اختيار الزوجين الصالحين: الخطوة الأولى</h3>
+                    <p>تبدأ التربية قبل وجود الطفل. صلاح الأم والأب هو أساس صلاح الأبناء.<br><b>التوجيه النبوي:</b> <span class="font-semibold text-green-700">"فاظفر بذات الدين تربت يداك"</span> (متفق عليه).</p>
+                </div>
+                 <div class="content-card">
+                    <h3 class="text-xl font-bold mb-2">2. التحصين الروحي: السنن عند الولادة</h3>
+                    <p>أول ما يقرع سمع المولود يجب أن يكون نداء التوحيد (الأذان)، وأول ما يذوقه هو حلاوة الإيمان (التحنيك بالتمر). هذه السنن بركة وحفظ إلهي.<br><b>التطبيق:</b> الأذان في الأذن اليمنى، والإقامة في اليسرى.</p>
+                </div>
+                 <div class="content-card">
+                    <h3 class="text-xl font-bold mb-2">3. الرضاعة الطبيعية: حق نفسي وجسدي</h3>
+                    <p>ليست مجرد غذاء، بل هي مصدر للأمان والحنان وبناء المناعة. القرآن يؤكد على حق الطفل في الرضاعة لمدة حولين كاملين.<br><b>الدليل:</b> <span class="font-semibold text-green-700">"وَالْوَالِدَاتُ يُرْضِعْنَ أَوْلَادَهُنَّ حَوْلَيْنِ كَامِلَيْنِ"</span> (البقرة: 233).</p>
+                </div>
+                 <div class="content-card">
+                    <h3 class="text-xl font-bold mb-2">4. الاستجابة للبكاء: غرس الأمان</h3>
+                    <p>البكاء هو لغة الطفل الوحيدة. الاستجابة السريعة والمتسقة لحاجاته (الجوع، الألم، الحاجة للحنان) تبني لديه الثقة في نفسه وفي العالم من حوله.</p>
+                </div>
+                 <div class="content-card">
+                    <h3 class="text-xl font-bold mb-2">5. الأثر الروحي: إسماع القرآن وذكر الله</h3>
+                    <p>حاسة السمع تعمل لدى الجنين. إسماعه القرآن وذكر الله في هذه المرحلة المبكرة يغرس في نفسه السكينة ويربطه بكلام الله فطرياً.</p>
+                </div>
+                <!-- Diagram Section -->
+                <div class="mt-8">
+                    <h3 class="text-2xl font-bold text-center mb-4 text-slate-700">ميزان التربية: الأثر والمستقبل</h3>
+                     <div class="diagram">
+                        <div class="diagram-item diagram-positive">
+                            <p class="font-bold">الاستجابة للحاجات</p>
+                            <p class="text-sm">تلبية سريعة لبكاء وحاجات الطفل</p>
+                        </div>
+                        <div class="diagram-arrow text-green-500">➔</div>
+                        <div class="diagram-item diagram-positive">
+                            <p class="font-bold">شخصية آمنة</p>
+                            <p class="text-sm">واثقة بنفسها وقادرة على بناء علاقات</p>
+                        </div>
+                    </div>
+                    <div class="diagram">
+                        <div class="diagram-item diagram-negative">
+                            <p class="font-bold">إهمال البكاء</p>
+                            <p class="text-sm">ترك الطفل يبكي طويلاً دون استجابة</p>
+                        </div>
+                        <div class="diagram-arrow text-red-500">➔</div>
+                        <div class="diagram-item diagram-negative">
+                            <p class="font-bold">شخصية قلقة</p>
+                            <p class="text-sm">تشعر بالرفض وانعدام الأمان</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Age 3-6 Page -->
+            <div id="age_3_6" class="main-content">
+                <!-- Content for Age 3-6 -->
+                 <h2 class="text-3xl font-bold text-center mb-6 text-slate-700">زمن اللعب وغرس المبادئ: 3 إلى 6 سنوات</h2>
+                 <div class="content-card">
+                     <h3 class="text-xl font-bold mb-2">1. بناء الإيمان: من خلق هذا؟</h3>
+                     <p>استغلال فضول الطفل وأسئلته لربط كل شيء جميل بالله الخالق. تبسيط مفهوم أن الله هو مصدر النعم (الطعام، الألعاب) يغرس محبته في قلبه. <br><b>التطبيق:</b> تعليم أدعية بسيطة مثل "بسم الله" قبل الأكل و"الحمد لله" بعده.</p>
+                 </div>
+                 <div class="content-card">
+                     <h3 class="text-xl font-bold mb-2">2. الأخلاق والسلوك: بالقدوة والتكرار</h3>
+                     <p>هذه هي السن الذهبية لغرس الآداب. تعليم الصدق وآداب الطعام والاستئذان يتم بالتقليد والتكرار اللطيف، لا بالأوامر الجافة.<br><b>المنهج النبوي:</b> <span class="font-semibold text-green-700">"يَا غُلامُ، سَمِّ اللَّهَ، وَكُلْ بِيَمِينِكَ، وَكُلْ مِمَّا يَلِيكَ"</span> (متفق عليه).</p>
+                 </div>
+                 <div class="content-card">
+                     <h3 class="text-xl font-bold mb-2">3. أهمية اللعب: وظيفة الطفل الأساسية</h3>
+                     <p>اللعب ليس تضييعاً للوقت، بل هو الأداة الأهم للتعلم والتطور. مشاركة الوالدين للطفل في لعبه واهتماماته (مثلما فعل النبي ﷺ مع أبي عمير وطائره الصغير) يبني علاقة قوية ويعزز نموه.</p>
+                 </div>
+                 <div class="content-card">
+                     <h3 class="text-xl font-bold mb-2">4. العدل بين الأبناء: وقاية من الغيرة</h3>
+                     <p>الطفل في هذه المرحلة شديد الحساسية. التمييز في العطايا أو القبلات أو الاهتمام يزرع بذور الغيرة والحسد. العدل هو صمام الأمان للعلاقة بين الإخوة.<br><b>التوجيه النبوي:</b> <span class="font-semibold text-green-700">"اتَّقُوا اللَّهَ وَاعْدِلُوا بَيْنَ أَوْلادِكُمْ"</span> (متفق عليه).</p>
+                 </div>
+                 <div class="content-card">
+                     <h3 class="text-xl font-bold mb-2">5. تعليم الاستئذان: غرس احترام الخصوصية</h3>
+                     <p>تدريب الطفل على طرق الباب والاستئذان قبل دخول غرفة الوالدين هو تطبيق عملي للتوجيه القرآني، ويعلمه حدوداً مهمة تحميه وتحترم خصوصية الآخرين.</p>
+                 </div>
+                  <!-- Diagram Section -->
+                <div class="mt-8">
+                    <h3 class="text-2xl font-bold text-center mb-4 text-slate-700">ميزان التربية: الأثر والمستقبل</h3>
+                     <div class="diagram">
+                        <div class="diagram-item diagram-positive">
+                            <p class="font-bold">العدل في المعاملة</p>
+                            <p class="text-sm">مساواة بين الأبناء في العطايا والاهتمام</p>
+                        </div>
+                        <div class="diagram-arrow text-green-500">➔</div>
+                        <div class="diagram-item diagram-positive">
+                            <p class="font-bold">أخوة متحابون</p>
+                            <p class="text-sm">علاقة صحية قائمة على المودة والتعاون</p>
+                        </div>
+                    </div>
+                    <div class="diagram">
+                        <div class="diagram-item diagram-negative">
+                            <p class="font-bold">التمييز والتفضيل</p>
+                            <p class="text-sm">تفضيل طفل على آخر في المعاملة</p>
+                        </div>
+                        <div class="diagram-arrow text-red-500">➔</div>
+                        <div class="diagram-item diagram-negative">
+                            <p class="font-bold">غيرة وعداوة</p>
+                            <p class="text-sm">علاقة متوترة بين الإخوة تسببها المشاعر السلبية</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Age 7-10 Page -->
+            <div id="age_7_10" class="main-content">
+                 <h2 class="text-3xl font-bold text-center mb-6 text-slate-700">مرحلة التكليف والتعليم: 7 إلى 10 سنوات</h2>
+                 <div class="content-card">
+                     <h3 class="text-xl font-bold mb-2">1. خارطة طريق الصلاة: بالترغيب ثم التأديب</h3>
+                     <p>الحديث النبوي <span class="font-semibold text-green-700">"مُرُوا أَوْلادَكُمْ بِالصَّلاةِ..."</span> هو المنهج. نبدأ بالأمر بالترغيب والتشجيع عند سن السابعة، ثم نلجأ للتأديب غير المبرح عند العاشرة بعد استنفاد كل الوسائل الأخرى.</p>
+                 </div>
+                 <div class="content-card">
+                     <h3 class="text-xl font-bold mb-2">2. التربية العقلية والإيمانية: ترسيخ اليقين</h3>
+                     <p>هذه هي المرحلة المثالية لغرس أسس العقيدة بشكل أعمق. تعليم الطفل حديث <span class="font-semibold text-green-700">"احفظ الله يحفظك"</span> يبني لديه عقيدة التوكل واليقين بأن النفع والضر بيد الله وحده، مما يحرره من الخوف من المخلوقين.</p>
+                 </div>
+                 <div class="content-card">
+                     <h3 class="text-xl font-bold mb-2">3. التفريق في المضاجع: غرس الحياء</h3>
+                     <p>هذا التوجيه النبوي هو بداية عملية للتربية الجنسية في الإسلام. يهدف إلى غرس مفاهيم الحياء، احترام الخصوصية، ووضع الحدود الجسدية بين الإخوة، وهو إجراء وقائي يحمي فطرتهم السليمة.</p>
+                 </div>
+                 <div class="content-card">
+                     <h3 class="text-xl font-bold mb-2">4. بناء المسؤولية: من الأقوال إلى الأفعال</h3>
+                     <p>تعويد الطفل على تحمل مسؤولياته مثل الالتزام بالصلاة، ترتيب غرفته، وأداء واجباته المدرسية، يجعله شخصاً منضبطاً وقادراً على إدارة شؤونه بنفسه في المستقبل.</p>
+                 </div>
+                 <div class="content-card">
+                     <h3 class="text-xl font-bold mb-2">5. اختيار الصديق: على دين خليله</h3>
+                     <p>مع تزايد أهمية الأصدقاء، يأتي دور الوالدين في توجيه الطفل نحو معايير اختيار الصديق الصالح، وتحذيره من رفقاء السوء، مع المراقبة الحكيمة دون تجسس.</p>
+                 </div>
+                <!-- Diagram Section -->
+                <div class="mt-8">
+                    <h3 class="text-2xl font-bold text-center mb-4 text-slate-700">ميزان التربية: الأثر والمستقبل</h3>
+                     <div class="diagram">
+                        <div class="diagram-item diagram-positive">
+                            <p class="font-bold">الترغيب في الصلاة</p>
+                            <p class="text-sm">ربط الصلاة بالحب والتشجيع والمكافأة</p>
+                        </div>
+                        <div class="diagram-arrow text-green-500">➔</div>
+                        <div class="diagram-item diagram-positive">
+                            <p class="font-bold">شخصية محبة للصلاة</p>
+                            <p class="text-sm">يقبل على العبادة بدافع داخلي</p>
+                        </div>
+                    </div>
+                    <div class="diagram">
+                        <div class="diagram-item diagram-negative">
+                            <p class="font-bold">الإجبار والقسوة</p>
+                            <p class="text-sm">ربط الصلاة بالخوف والعقاب فقط</p>
+                        </div>
+                        <div class="diagram-arrow text-red-500">➔</div>
+                        <div class="diagram-item diagram-negative">
+                            <p class="font-bold">شخصية نافرة من الدين</p>
+                            <p class="text-sm">يترك الصلاة عند غياب الرقابة</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Age 11+ Page -->
+            <div id="age_11_plus" class="main-content">
+                 <h2 class="text-3xl font-bold text-center mb-6 text-slate-700">مرحلة المصاحبة وبناء الهوية: 11+ سنة</h2>
+                 <div class="content-card">
+                     <h3 class="text-xl font-bold mb-2">1. الانتقال من التأديب إلى المصاحبة: كن صديقه الأول</h3>
+                     <p>دور المربي يتغير من "المؤدب" إلى "الصاحب" والناصح الأمين. بناء علاقة صداقة حقيقية، ومشاركته اهتماماته، يجعله يبوح بمشاكله لوالديه بدلاً من البحث عن حلول لدى أقرانه.</p>
+                 </div>
+                 <div class="content-card">
+                     <h3 class="text-xl font-bold mb-2">2. بناء المسؤولية الكاملة: من الأمر إلى التفويض</h3>
+                     <p>يجب الانتقال من إعطاء الأوامر إلى تفويض المسؤوليات. تكليفه بمسؤوليات حقيقية داخل الأسرة وأخذ رأيه في بعض القرارات، يشعره بقيمته وأهميته.</p>
+                 </div>
+                 <div class="content-card">
+                     <h3 class="text-xl font-bold mb-2">3. التربية الإيمانية العقلانية: من التلقين إلى الإقناع</h3>
+                     <p>لم يعد التلقين كافياً. يجب مناقشة الشبهات التي قد يتعرض لها بصدر رحب وعلم، وتحويل هذه الشبهات إلى فرصة لترسيخ الإيمان على أساس من القناعة العقلية.</p>
+                 </div>
+                 <div class="content-card">
+                     <h3 class="text-xl font-bold mb-2">4. التربية على العفة والحياء: فقه البلوغ</h3>
+                     <p>مع حدوث البلوغ، يصبح من الضروري شرح أحكام الطهارة، والتأكيد على أهمية غض البصر، وبيان حدود العلاقة بين الجنسين بأسلوب يجمع بين الحكمة الشرعية والتفهم لطبيعة المرحلة.</p>
+                 </div>
+                 <div class="content-card">
+                     <h3 class="text-xl font-bold mb-2">5. بناء الهوية: من أنا؟</h3>
+                     <p>مساعدة المراهق على اكتشاف نقاط قوته وشغفه، وربطها بهويته كمسلم، يمنحه أساساً صلباً لمواجهة التيارات الفكرية المنحرفة، ويعزز اعتزازه بدينه وقيمه.</p>
+                 </div>
+                <!-- Diagram Section -->
+                <div class="mt-8">
+                    <h3 class="text-2xl font-bold text-center mb-4 text-slate-700">ميزان التربية: الأثر والمستقبل</h3>
+                     <div class="diagram">
+                        <div class="diagram-item diagram-positive">
+                            <p class="font-bold">الحوار والصداقة</p>
+                            <p class="text-sm">فتح قنوات حوار آمنة ومشاركة الاهتمامات</p>
+                        </div>
+                        <div class="diagram-arrow text-green-500">➔</div>
+                        <div class="diagram-item diagram-positive">
+                            <p class="font-bold">شخصية واثقة ومنتمية</p>
+                            <p class="text-sm">يعتبر الأهل المرجع الأول له</p>
+                        </div>
+                    </div>
+                    <div class="diagram">
+                        <div class="diagram-item diagram-negative">
+                            <p class="font-bold">التسلط والتحكم</p>
+                            <p class="text-sm">فرض الأوامر وعدم احترام الخصوصية</p>
+                        </div>
+                        <div class="diagram-arrow text-red-500">➔</div>
+                        <div class="diagram-item diagram-negative">
+                            <p class="font-bold">شخصية متمردة ومنعزلة</p>
+                            <p class="text-sm">يبحث عن قدوات خارج الأسرة</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Digital Age Page -->
+            <div id="digital_age" class="main-content">
+                 <h2 class="text-3xl font-bold text-center mb-6 text-slate-700">تحديات العصر الرقمي: حصون في وجه العاصفة</h2>
+                 <div class="content-card">
+                     <h3 class="text-xl font-bold mb-2">1. غرس المراقبة الذاتية: الله يراني</h3>
+                     <p>تعليم الطفل أن الله يراه في كل حين هو خط الدفاع الأول والأقوى. هذا الوازع الداخلي يجعله يغلق النافذة المحرمة حتى في غياب رقابة الوالدين.<br><b>المبدأ:</b> <span class="font-semibold text-green-700">"أَنْ تَعْبُدَ اللَّهَ كَأَنَّكَ تَرَاهُ، فَإِنْ لَمْ تَكُنْ تَرَاهُ فَإِنَّهُ يَرَاك"</span> (متفق عليه).</p>
+                 </div>
+                 <div class="content-card">
+                     <h3 class="text-xl font-bold mb-2">2. وضع قواعد واضحة: لا هواتف على مائدة الطعام</h3>
+                     <p>يتطلب الأمر وضع قواعد عائلية متفق عليها، مثل تحديد أوقات وأماكن مسموح بها للشاشات، ومراقبة المحتوى بما يتناسب مع عمر الطفل.</p>
+                 </div>
+                 <div class="content-card">
+                     <h3 class="text-xl font-bold mb-2">3. توفير البدائل الجذابة: املأ وقت فراغه</h3>
+                     <p>لا يكفي أن نقول "لا" للشاشة، بل يجب أن نوفر "نعم" لأنشطة أخرى ممتعة ومفيدة، كالرياضة، والقراءة، والرحلات العائلية، والأعمال التطوعية.</p>
+                 </div>
+                 <div class="content-card">
+                     <h3 class="text-xl font-bold mb-2">4. الحوار المفتوح: بناء الثقة</h3>
+                     <p>بدلاً من المنع الغامض الذي يولد الفضول، يجب التحدث بصراحة مع الأبناء حول مخاطر الإنترنت، وتشجيعهم على إخبارك بأي موقف غريب أو محتوى مزعج يتعرضون له.</p>
+                 </div>
+                 <div class="content-card">
+                     <h3 class="text-xl font-bold mb-2">5. آداب العالم الرقمي: الأخلاق لا تتجزأ</h3>
+                     <p>تعليم الطفل أن الصدق والأمانة واحترام الآخرين هي قيم تنطبق على العالم الرقمي كما تنطبق على العالم الواقعي. لا للتنمر الإلكتروني، ولا لنشر الشائعات.</p>
+                 </div>
+                <!-- Diagram Section -->
+                <div class="mt-8">
+                    <h3 class="text-2xl font-bold text-center mb-4 text-slate-700">ميزان التربية: الأثر والمستقبل</h3>
+                     <div class="diagram">
+                        <div class="diagram-item diagram-positive">
+                            <p class="font-bold">توفير بدائل ممتعة</p>
+                            <p class="text-sm">رياضة، قراءة، أنشطة اجتماعية</p>
+                        </div>
+                        <div class="diagram-arrow text-green-500">➔</div>
+                        <div class="diagram-item diagram-positive">
+                            <p class="font-bold">شخصية متوازنة</p>
+                            <p class="text-sm">يستخدم التكنولوجيا بوعي ولا يدمنها</p>
+                        </div>
+                    </div>
+                    <div class="diagram">
+                        <div class="diagram-item diagram-negative">
+                            <p class="font-bold">ترك الطفل للشاشة</p>
+                            <p class="text-sm">الشاشة هي جليسته الوحيدة</p>
+                        </div>
+                        <div class="diagram-arrow text-red-500">➔</div>
+                        <div class="diagram-item diagram-negative">
+                            <p class="font-bold">شخصية مدمنة ومنعزلة</p>
+                            <p class="text-sm">يفقد مهاراته الاجتماعية والواقعية</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        // This is a robust script to handle navigation.
+        // It waits for the entire page to load before running.
+        window.addEventListener('DOMContentLoaded', () => {
+            const buttons = document.querySelectorAll('.nav-button');
+            const pages = document.querySelectorAll('.main-content');
+            const homePage = document.getElementById('home');
+            const foundationsPage = document.getElementById('foundations');
+
+            function showPage(targetId) {
+                // Hide all pages
+                pages.forEach(page => {
+                    page.classList.remove('active');
+                });
+
+                // Deactivate all buttons
+                buttons.forEach(button => {
+                    button.classList.remove('active');
+                });
+                
+                let pageToShow = document.getElementById(targetId);
+                // If the target is 'home' or doesn't exist, show the home page.
+                if (targetId === 'home' || !pageToShow) {
+                    pageToShow = homePage;
+                     // Activate the home button
+                    document.querySelector('button[data-target="home"]').classList.add('active');
+                } else {
+                     // Activate the corresponding button
+                    document.querySelector(`button[data-target="${targetId}"]`).classList.add('active');
+                }
+                
+                // Show the target page
+                pageToShow.classList.add('active');
+            }
+
+            buttons.forEach(button => {
+                button.addEventListener('click', () => {
+                    const targetId = button.dataset.target;
+                    showPage(targetId);
+                });
+            });
+
+            // Initially show the 'foundations' page, not the home page.
+            // But let's keep the logic simple: start with foundations as requested.
+            foundationsPage.classList.add('active');
+            homePage.classList.remove('active'); // Ensure home is hidden if foundations is active initially
+        });
+    </script>
+</body>
+</html>
